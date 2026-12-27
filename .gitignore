@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+
+data/processed/
+data/rejected/
+logs/
+
+.ipynb_checkpoints/
+
+*.log
+.DS_Store
